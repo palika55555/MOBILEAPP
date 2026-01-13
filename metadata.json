@@ -1,0 +1,19 @@
+{
+  "name": "Copy of FitGemini AI",
+  "short_name": "FitGemini",
+  "description": "Mobile-ready AI fitness companion. Install to your home screen on iOS/Android for a native experience.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2964/2964514.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "display": "standalone",
+  "theme_color": "#4f46e5",
+  "background_color": "#f8fafc",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
